@@ -4,7 +4,7 @@
 Protocol）暴露出來，讓 AI 助手能驅動編輯器：場景／節點／組件／預製體／資源
 操作、專案執行與建構、debug log 等。
 
-> **Fork 注意**：這個 repo 是 [`arnie1128/cocos-mcp-server`](https://github.com/arnie1128/cocos-mcp-server)
+> **Fork 注意**：這個 repo 是 [`shang-px/cocos-mcp-server`](https://github.com/shang-px/cocos-mcp-server)
 > v1.4.0 的個人 fork，不對齊上游 README 中宣告的 v1.5.0 規劃（50 工具收斂、
 > action router、token -50% 等都未實作；上游 v1.5.0 從未推到 GitHub）。
 > 與上游的差異與決策見 [`docs/adr/0001-skip-v1.5.0-spec.md`](docs/adr/0001-skip-v1.5.0-spec.md)
@@ -144,4 +144,4 @@ zod schema，在 `execute()` switch 加入 dispatch，方法寫 scene-side 或 h
 
 ## 授權
 
-MIT，承襲上游。原作者 LiDaxian / arnie1128。
+MIT，承襲上游。原作者 LiDaxian / shang-px。

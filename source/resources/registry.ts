@@ -191,7 +191,7 @@ function readDocsFile(absPath: string): string {
         return fs.readFileSync(absPath, 'utf8');
     } catch (e: any) {
         if (e?.code === 'ENOENT') {
-            return `# Resource unavailable\n\nFile not found at install path: \`${absPath}\`\n\nThe docs resource expected this file at the extension root. If the\nextension was installed without source files, fetch the latest from\nhttps://github.com/arnie1128/cocos-mcp-server.`;
+            return `# Resource unavailable\n\nFile not found at install path: \`${absPath}\`\n\nThe docs resource expected this file at the extension root. If the\nextension was installed without source files, fetch the latest from\nhttps://github.com/shang-px/cocos-mcp-server.`;
         }
         throw e;
     }

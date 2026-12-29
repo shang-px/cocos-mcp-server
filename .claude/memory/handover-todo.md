@@ -77,7 +77,7 @@ the text at build time) is a new design. Propose it and wait for the owner.
 ## ADR 0001 names the wrong fork source
 
 `docs/adr/0001-skip-v1.5.0-spec.md` says the fork came from
-`arnie1128/cocos-mcp-server`. That is this repository; `package.json` names
+`shang-px/cocos-mcp-server`. That is this repository; `package.json` names
 LiDaxian's cocos-mcp-server v1.4.0, and `AGENTS.md` states it correctly.
 
 **How to apply:** ADRs are immutable records. A correction is the owner's
